@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Masuk - Perpustakaan Digital Majelis PDM</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#3e4947",
+            "error": "#ba1a1a",
+            "on-secondary-fixed-variant": "#005048",
+            "tertiary-fixed": "#ffe08e",
+            "on-tertiary-fixed": "#241a00",
+            "inverse-surface": "#283044",
+            "surface-container-lowest": "#ffffff",
+            "inverse-primary": "#80d5cb",
+            "surface-tint": "#006a63",
+            "surface-bright": "#faf8ff",
+            "on-tertiary-fixed-variant": "#584400",
+            "secondary-fixed-dim": "#4fdbc8",
+            "on-secondary": "#ffffff",
+            "error-container": "#ffdad6",
+            "secondary-container": "#6df5e1",
+            "surface-variant": "#dae2fd",
+            "on-error-container": "#93000a",
+            "tertiary-container": "#cea72c",
+            "primary-container": "#0f766e",
+            "tertiary": "#755b00",
+            "on-tertiary": "#ffffff",
+            "primary-fixed": "#9cf2e8",
+            "surface": "#faf8ff",
+            "on-primary-fixed-variant": "#00504a",
+            "secondary": "#006b5f",
+            "surface-container-low": "#f2f3ff",
+            "on-background": "#131b2e",
+            "on-primary-fixed": "#00201d",
+            "on-error": "#ffffff",
+            "on-primary": "#ffffff",
+            "on-secondary-container": "#006f64",
+            "on-tertiary-container": "#503d00",
+            "primary": "#005c55",
+            "surface-container-highest": "#dae2fd",
+            "on-secondary-fixed": "#00201c",
+            "surface-container-high": "#e2e7ff",
+            "primary-fixed-dim": "#80d5cb",
+            "outline-variant": "#bdc9c6",
+            "secondary-fixed": "#71f8e4",
+            "surface-dim": "#d2d9f4",
+            "tertiary-fixed-dim": "#ecc246",
+            "outline": "#6e7977",
+            "surface-container": "#eaedff",
+            "inverse-on-surface": "#eef0ff",
+            "on-primary-container": "#a3faef",
+            "on-surface": "#131b2e",
+            "background": "#faf8ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem",
+            "space-md": "1rem",
+            "margin": "2rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem",
+            "gutter-mobile": "1rem",
+            "space-xl": "2.5rem",
+            "margin-mobile": "1rem"
+          },
+          "fontFamily": {
+            "body-sm": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "display-mobile": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-sm": ["19px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "-0.005em", "fontWeight": "600" }],
+            "display": ["38px", { "lineHeight": "46px", "letterSpacing": "-0.025em", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.025em", "fontWeight": "600" }],
+            "display-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .font-arabic {
+      font-family: 'Amiri', serif;
+    }
+
+    .islamic-geo-pattern {
+      background-image:
+        radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.04) 2px, transparent 2px),
+        radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.04) 2px, transparent 2px),
+        linear-gradient(45deg, rgba(255, 255, 255, 0.025) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.025) 75%),
+        linear-gradient(-45deg, rgba(255, 255, 255, 0.025) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.025) 75%);
+      background-size: 48px 48px;
+      background-position: 0 0, 24px 24px, 0 0, 24px 24px;
+    }
+  </style>
+</head>
+
+<body class="bg-surface text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+  <main class="min-h-screen w-full grid grid-cols-1 lg:grid-cols-12">
+    <!-- Left Column: Emerald Branding Panel -->
+    <section
+      class="lg:col-span-5 xl:col-span-6 bg-primary-container islamic-geo-pattern text-on-primary relative flex flex-col justify-between p-8 lg:p-12 xl:p-16 overflow-hidden">
+      <!-- Subtle decorative radial glow -->
+      <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 rounded-full bg-primary opacity-40 blur-3xl">
+      </div>
+      <div
+        class="pointer-events-none absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-tertiary-container opacity-10 blur-3xl">
+      </div>
+      <!-- Top Brand Logo -->
+      <div class="relative z-10 flex items-center gap-3.5">
+        <div
+          class="w-11 h-11 rounded-xl bg-on-primary/10 border border-tertiary-fixed-dim/40 flex items-center justify-center shadow-sm">
+          <div class="relative flex items-center justify-center">
+            <span class="material-symbols-outlined text-on-primary text-2xl">menu_book</span>
+            <span class="material-symbols-outlined text-tertiary-fixed-dim text-xs absolute -top-1 -right-1.5"
+              style="font-variation-settings: 'FILL' 1;">dark_mode</span>
+          </div>
+        </div>
+        <div>
+          <span class="block font-headline-sm text-headline-sm text-on-primary tracking-tight">Perpustakaan
+            Digital</span>
+          <span class="block font-label-md text-label-md text-tertiary-fixed-dim">Majelis PDM Muhammadiyah</span>
+        </div>
+      </div>
+      <!-- Center Hero Copy -->
+      <div class="relative z-10 my-12 lg:my-auto max-w-xl">
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-on-primary/10 border border-on-primary/15 mb-6">
+          <span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim"></span>
+          <span class="font-label-sm text-label-sm text-tertiary-fixed">Portal Literasi Resmi Persyarikatan</span>
+        </div>
+        <h1 class="font-display-mobile text-display-mobile lg:font-display lg:text-display text-on-primary mb-5">
+          Khazanah Literasi Islam Berkemajuan
+        </h1>
+        <p class="font-body-lg text-body-lg text-on-primary-container/90 leading-relaxed">
+          Akses ribuan kitab rujukan, putusan Majelis Tarjih, tafsir, dan arsip resmi Persyarikatan Muhammadiyah dalam
+          satu portal digital.
+        </p>
+      </div>
+      <!-- Bottom Quote Card -->
+      <div class="relative z-10 rounded-xl bg-primary/60 backdrop-blur-sm border border-on-primary/15 p-6 max-w-xl">
+        <div class="flex items-start gap-4">
+          <span class="material-symbols-outlined text-tertiary-fixed-dim text-2xl shrink-0 mt-1">format_quote</span>
+          <div class="w-full">
+            <p class="font-arabic text-2xl text-on-primary text-right leading-loose mb-3" dir="rtl" lang="ar">
+              طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ
+            </p>
+            <p class="font-body-sm text-body-sm text-on-primary-container leading-relaxed">
+              "Menuntut ilmu itu wajib atas setiap Muslim." — <span class="text-tertiary-fixed font-medium">HR. Ibnu
+                Majah</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Right Column: Clean White Login Form -->
+    <section
+      class="lg:col-span-7 xl:col-span-6 bg-surface-container-lowest flex flex-col justify-between p-6 sm:p-10 lg:p-12 xl:p-16">
+      <!-- Top Right Navigation Link -->
+      <div class="flex justify-end">
+        <a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200"
+          href="#">
+          <span class="material-symbols-outlined text-lg">arrow_back</span>
+          <span>Kembali ke Beranda</span>
+        </a>
+      </div>
+      <!-- Centered Form Container -->
+      <div class="w-full max-w-md mx-auto my-auto py-8">
+        <div class="mb-8">
+          <h2
+            class="font-headline-lg-mobile text-headline-lg-mobile lg:font-headline-lg lg:text-headline-lg text-on-surface mb-2">
+            Masuk ke Akun Anda
+          </h2>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Gunakan Email atau Nomor Baku Muhammadiyah (NBM) yang terdaftar.
+          </p>
+        </div>
+        <form class="space-y-5" id="login-form" onsubmit="handleLogin(event)">
+          <!-- Input 1: Email or NBM -->
+          <div>
+            <label class="block font-label-lg text-label-lg text-on-surface mb-2" for="identity">
+              Email atau NBM (Nomor Baku Muhammadiyah)
+            </label>
+            <div class="relative">
+              <span
+                class="material-symbols-outlined text-outline text-xl absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">badge</span>
+              <input
+                class="w-full h-11 pl-11 pr-4 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors"
+                id="identity" name="identity" placeholder="contoh: nama@muhammadiyah.or.id atau M-89240" required=""
+                type="text" />
+            </div>
+          </div>
+          <!-- Input 2: Password -->
+          <div>
+            <label class="block font-label-lg text-label-lg text-on-surface mb-2" for="password">
+              Kata Sandi
+            </label>
+            <div class="relative">
+              <span
+                class="material-symbols-outlined text-outline text-xl absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">lock</span>
+              <input
+                class="w-full h-11 pl-11 pr-11 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors"
+                id="password" name="password" placeholder="Masukkan kata sandi Anda" required="" type="password" />
+              <button aria-label="Tampilkan atau sembunyikan kata sandi"
+                class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface p-1 rounded transition-colors"
+                id="toggle-password" type="button">
+                <span class="material-symbols-outlined text-xl" id="eye-icon">visibility</span>
+              </button>
+            </div>
+          </div>
+          <!-- Options Row -->
+          <div class="flex items-center justify-between pt-1">
+            <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+              <input class="w-4 h-4 rounded border-outline-variant text-primary-container focus:ring-primary-container"
+                name="remember" type="checkbox" />
+              <span class="font-body-sm text-body-sm text-on-surface-variant">Ingat saya</span>
+            </label>
+            <a class="font-label-lg text-label-lg text-primary hover:text-primary-container transition-colors" href="#">
+              Lupa kata sandi?
+            </a>
+          </div>
+          <!-- Primary Submit Button -->
+          <button
+            class="w-full h-11 rounded-lg bg-primary-container hover:bg-primary active:bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-primary-container focus:ring-offset-2"
+            type="submit">
+            <span>Masuk ke Perpustakaan</span>
+            <span class="material-symbols-outlined text-lg">login</span>
+          </button>
+        </form>
+        <!-- Divider -->
+        <div class="relative my-6">
+          <div class="absolute inset-0 flex items-center">
+            <div class="w-full border-t border-outline-variant/70"></div>
+          </div>
+          <div class="relative flex justify-center">
+            <span class="bg-surface-container-lowest px-3 font-body-sm text-body-sm text-outline">atau</span>
+          </div>
+        </div>
+        <!-- Secondary Outlined Button -->
+        <button
+          class="w-full h-11 rounded-lg bg-surface-container-lowest border border-outline-variant hover:border-primary-container hover:bg-primary-fixed/20 text-primary font-label-lg text-label-lg flex items-center justify-center gap-2.5 transition-colors duration-200"
+          type="button">
+          <span class="material-symbols-outlined text-xl">verified_user</span>
+          <span>Masuk dengan SSO KTAM / NBM</span>
+        </button>
+        <!-- Register Link -->
+        <p class="mt-7 text-center font-body-sm text-body-sm text-on-surface-variant">
+          Belum memiliki akses anggota?
+          <a class="font-label-lg text-label-lg text-primary hover:text-primary-container ml-1 transition-colors"
+            href="#">
+            Daftar Keanggotaan Baru
+          </a>
+        </p>
+      </div>
+      <!-- Footer Note -->
+      <footer class="text-center pt-4">
+        <p class="font-body-sm text-body-sm text-outline">
+          © 2025 Perpustakaan Digital Majelis PDM. Hak Cipta Dilindungi.
+        </p>
+      </footer>
+    </section>
+  </main>
+  <script>
+    const togglePasswordBtn = document.getElementById('toggle-password');
+    const passwordInput = document.getElementById('password');
+    const eyeIcon = document.getElementById('eye-icon');
+
+    togglePasswordBtn.addEventListener('click', () => {
+      const isPassword = passwordInput.getAttribute('type') === 'password';
+      passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+      eyeIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+    });
+
+    function handleLogin(event) {
+      event.preventDefault();
+      const submitBtn = event.target.querySelector('button[type="submit"]');
+      const originalContent = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span>Memverifikasi...</span>';
+      setTimeout(() => {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalContent;
+      }, 1200);
+    }
+  </script>
+</body>
+
+</html>
